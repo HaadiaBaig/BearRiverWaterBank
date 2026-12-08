@@ -175,7 +175,7 @@ The following section contains details on how to guide a model session.
 
 Figure 5: Historic elevation of Bear Lake at the beginning of water year(ft)
 
-3.  In **Row 37,** select natural flow from the drop-down list. The list contains estimated historic natural flows for water years 2004 - 2001.
+3.  In **Row 37,** select natural flow from the drop-down list. The list contains estimated historic natural flows for water years 2004 - 2021.
     -   The model also shows the year for the selected flow.
 
 ![The image is a line chart depicting the historical flow rates (in million acre-feet) of the Bear River Basin across various locations in Utah and Idaho, from 2004 to 2021. AI-generated content may be incorrect.](media/2498a1cc954da85849f25248cac99605.png)
