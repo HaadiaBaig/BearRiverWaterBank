@@ -1,0 +1,14 @@
+﻿Session,Bank Budget,# of years traded,Bank Total Spent,Deliver to GSL,Bank Average Spent per year,Average delivered to GSL per year,Average Cost,GSL Start Level,GSL End Level
+,Million $,,Million $,1000 acft,Million $,1000-acft,$ / acft,ft,ft
+Session 1,0,,13.67,43.2,13.67,43.2,316.32,,
+Session 2,250,2,85.19,348.14,42.59,174.07,244.69,,
+Session 3,10,2,6.95,80,3.48,40,86.88,,
+Session 4,200,4,23.24,458.83,5.81,114.71,50.65,,
+Session 5,200,2,59.03,127.96,29.52,63.98,461.34,,
+Session 6,100,3,92.17,285.05,30.72,95.02,323.34,,
+Session 7,500,2,57.86,96.49,28.93,48.24,599.68,,
+Session 8,70,3,54.85,235.78,18.28,78.59,232.62,4194.48,4192.08
+Session 9,50,2,26.79,97.53,13.4,48.76,274.74,4192.62,4188.93
+Session 10,100,3,63.76,568.89,21.25,189.63,112.07,4194.08,4189.51
+Session 11,300,2,145.67,385.01,72.84,192.5,378.36,4194.48,4191.16
+Session 12,240,2,60.25,342.41,30.12,171.21,175.96,4194.48,4191.42
